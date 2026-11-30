@@ -2,10 +2,10 @@
 
 # Dev Toolbox
 
-**89 developer tools in a single page. Runs entirely in the browser.**
+**111 developer tools in a single page. Runs entirely in the browser.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Tools](https://img.shields.io/badge/tools-89-222222?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/tools-111-222222?style=flat-square)](#tools)
 [![Offline](https://img.shields.io/badge/offline-yes-222222?style=flat-square)](#privacy)
 [![Tracking](https://img.shields.io/badge/tracking-none-222222?style=flat-square)](#privacy)
 [![Build](https://img.shields.io/badge/build-none_required-222222?style=flat-square)](#quick-start)
@@ -38,7 +38,7 @@ Author: **sapthesh**
 
 ## Overview
 
-Dev Toolbox is a single-page collection of 89 IT and developer tools,
+Dev Toolbox is a single-page collection of 111 IT and developer tools,
 organised in a grouped, searchable sidebar with the selected tool in the
 main content area.
 
@@ -48,6 +48,7 @@ main content area.
 - Live search across all tools — `Cmd/Ctrl + K` focuses the search box
 - Usage guides and agent documentation live in a separate Docs & Usage view
 - Mobile layout: sidebar stacks full-width above the content
+- Footer: Dev Toolbox by sapthesh · MIT License · Fully offline · No telemetry
 
 Open `index.html` in a modern browser. That is the full installation.
 
@@ -117,6 +118,10 @@ npx serve .
 | Basic Auth Generator | — |
 | OTP Code Generator | TOTP / HOTP |
 | Password Generator | Length, character sets, exclude look-alikes |
+| JWT Generator / Signer | HS256/384/512 signing |
+| File Hash / Checksum | SHA-256/512 + MD5 of a file |
+| PKCE Generator | code_verifier + S256 challenge |
+| ECDSA Key Pair Generator | P-256 / P-384 PEM |
 
 ### Generators
 
@@ -125,6 +130,7 @@ npx serve .
 | ULID Generator | Timestamp breakdown + decoder |
 | Random Port Generator | — |
 | Lorem Ipsum Generator | — |
+| UUID v7 + NanoID Generator | Time-ordered UUID + short IDs |
 
 ### Converters
 
@@ -141,15 +147,24 @@ npx serve .
 | Text to NATO Alphabet | — |
 | Text to Binary | — |
 | Text to Unicode | Decimal / hex / binary / U+ / HTML entity |
-| YAML ↔ JSON | — |
-| TOML ↔ JSON | — |
-| YAML ↔ TOML | — |
-| JSON ↔ XML | — |
-| JSON ↔ CSV | — |
+| YAML to JSON | — |
+| JSON to YAML | — |
+| TOML to JSON | — |
+| JSON to TOML | — |
+| YAML to TOML | — |
+| TOML to YAML | — |
+| JSON to XML | — |
+| XML to JSON | — |
+| JSON to CSV | — |
+| CSV to JSON | — |
 | Markdown to HTML | — |
 | URL Encoder / Decoder | — |
 | HTML Entities | — |
 | Temperature Converter | — |
+| Time Zone Converter | Intl API, multiple zones |
+| Contrast Checker WCAG | Ratio + AA/AAA |
+| Hex / Base32 / Base58 Converter | Encode / decode |
+| Data Size Converter | Decimal vs binary |
 
 ### Web & Dev
 
@@ -178,6 +193,12 @@ npx serve .
 | Regex Memo | — |
 | MIME Types | — |
 | Crontab Generator | With next-run times |
+| JSONPath Tester | Query JSON by path |
+| CSS Formatter & Minifier | Pretty + minify |
+| cURL → Fetch / Python Converter | Paste curl, get code |
+| SemVer Comparator / Bumper | Compare, bump, range check |
+| .env Generator / Parser | JSON/YAML ↔ dotenv |
+| Robots.txt / Sitemap Generator | Form-based |
 
 ### Text Tools
 
@@ -191,6 +212,8 @@ npx serve .
 | Numeronym Generator | — |
 | ASCII Art Text Generator | — |
 | Text to ASCII / Unicode | Table view |
+| Markdown Table Generator | CSV/TSV to aligned table |
+| Morse Code Converter | Text ↔ Morse + audio |
 
 ### Network
 
@@ -202,6 +225,7 @@ npx serve .
 | MAC Address Lookup | Built-in common-vendor list |
 | MAC Address Generator | — |
 | IPv6 ULA Generator | — |
+| IPv6 Subnet Calculator | Network, range, count |
 
 ### Date, Math & Calc
 
@@ -215,6 +239,8 @@ npx serve .
 | Benchmark Builder | — |
 | Phone Parser & Formatter | — |
 | IBAN Validator & Parser | — |
+| Date Difference / Age Calculator | Days + age breakdown |
+| Luhn Validator | Check + check digit |
 
 ### Media & More
 
@@ -224,6 +250,8 @@ npx serve .
 | WiFi QR Code Generator | — |
 | SVG Placeholder Generator | — |
 | Camera Recorder | Needs camera permission |
+| Image Resizer / Converter | Canvas PNG/JPG/WebP |
+| QR Code Decoder | Upload/camera, vendored jsQR |
 
 ---
 
@@ -244,7 +272,7 @@ npx serve .
 ```bash
 git init
 git add index.html assets README.md LICENSE
-git commit -m "Dev Toolbox — 89 tools, fully offline"
+git commit -m "Dev Toolbox — 111 tools, fully offline"
 git branch -M main
 git remote add origin https://github.com/<username>/<repo>.git
 git push -u origin main
@@ -255,7 +283,7 @@ Then enable Pages as above.
 | Version | Size | Upload method |
 |---|---|---|
 | Single-file `index.html` | ~1.4 MB | Web UI or `git push` |
-| Multi-file (`index.html` + `assets/`) | ~272 KB | Local `git push` (binary fonts included) |
+| Multi-file (`index.html` + `assets/`) | ~284 KB zipped, ~488 KB unzipped | Local `git push` (binary fonts included) |
 
 Custom domain: **Settings → Pages → Custom domain**, then follow GitHub's
 DNS instructions and enable **Enforce HTTPS**.
@@ -280,6 +308,7 @@ assets/
   js-yaml.min.js     YAML parser, vendored
   bcrypt.min.js      bcryptjs, vendored
   qrcode.min.js      qrcode-generator, vendored
+  jsqr.js            jsQR 1.4.0, vendored
   fonts.css          @font-face rules
   *.woff2            JetBrains Mono, Manrope, Outfit (14 files)
 README.md
@@ -300,7 +329,7 @@ multi-file source by inlining the libraries and fonts.
 | Crypto / randomness | Web Crypto API (`crypto.subtle`, `getRandomValues`) |
 | YAML | js-yaml, vendored locally |
 | Bcrypt | bcryptjs, vendored locally |
-| QR codes | qrcode-generator, vendored locally |
+| QR codes | qrcode-generator + jsQR 1.4.0, vendored locally |
 | Fonts | JetBrains Mono, Manrope, Outfit — self-hosted woff2 |
 
 Browser support: modern evergreen browsers with Web Crypto (Chrome, Edge,
@@ -365,6 +394,6 @@ Pull requests are welcome. Keep the core rules:
 
 <div align="center">
 
-89 tools · fully offline · no telemetry · no tracking
+111 tools · fully offline · no telemetry · no tracking
 
 </div>
