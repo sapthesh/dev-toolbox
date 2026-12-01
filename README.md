@@ -11,10 +11,12 @@
 [![Offline](https://img.shields.io/badge/offline-yes-222222?style=flat-square)](#privacy)
 [![Tracking](https://img.shields.io/badge/tracking-none-222222?style=flat-square)](#privacy)
 [![Build](https://img.shields.io/badge/build-none_required-222222?style=flat-square)](#quick-start)
+<a href="https://hits.sh/github.com/sapthesh/dev-toolbox/"><img alt="Hits" src="https://hits.sh/github.com/sapthesh/dev-toolbox.svg?view=today-total&color=fe7d37"/></a>
 
 [![HTML5](https://img.shields.io/badge/HTML5-222222?style=flat-square&logo=html5&logoColor=white)](#tech-stack)
 [![CSS3](https://img.shields.io/badge/CSS3-222222?style=flat-square&logo=css3&logoColor=white)](#tech-stack)
 [![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)](#tech-stack)
+
 
 Author: **sapthesh**
 
